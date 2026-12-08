@@ -1,7 +1,8 @@
 # One Sentence That Fixes Coding Agents
 
-[![make.fun bounty: u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b](https://img.shields.io/badge/make.fun-u--makoyo--del--one--sentence--that--fixes--coding--agents--e8b0140b-blue)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
-[![repo: ifulchina-ops/makoyo-fixes-coding-agents-20261208](https://img.shields.io/badge/github-ifulchina--ops%2Fmakoyo--fixes--coding--agents--20261208-black)](https://github.com/ifulchina-ops/makoyo-fixes-coding-agents-20261208)
+[![make.fun · u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
+[![rank](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/ifulchina-ops/makoyo-fixes-coding-agents-20261208/rank.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
+[![reward](https://make.fun/badge/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b/ifulchina-ops/makoyo-fixes-coding-agents-20261208/reward.svg)](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b)
 
 Entry for the make.fun bounty [One Sentence That Fixes Coding Agents](https://make.fun/bounty/u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b) (`u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b`).
 
